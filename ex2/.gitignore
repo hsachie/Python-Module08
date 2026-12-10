@@ -1,0 +1,12 @@
+# Real configuration with secrets: never commit it
+.env
+
+# Virtual environments
+matrix_env/
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+.mypy_cache/
